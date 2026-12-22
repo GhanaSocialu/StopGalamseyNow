@@ -61,8 +61,11 @@ def add_geo(f):
 polys = polys.map(add_geo).filter(ee.Filter.gte("hectares", 3))
 with_lc = lc.reduceRegions(collection=polys, reducer=ee.Reducer.mode(), scale=30, tileScale=4) \
     .map(lambda f: f.set("landcover", f.get("mode")))
-both = water.addBands(burned).reduceRegions(collection=with_lc, reducer=ee.Reducer.max(), scale=30, tileScale=4) \
-    .select(["lat", "lon", "hectares", "landcover", "water", "burned"], retainGeometry=False)
+both = water.addBands(burned).reduceRegions(collection=with_lc, reducer=ee.Reducer.max(), scale=30, tileScale=4)
+# an export needs a geometry, so each patch becomes a point at its centre
+both = both.map(lambda f: ee.Feature(
+    ee.Geometry.Point([f.get("lon"), f.get("lat")]),
+    f.toDictionary(["lat", "lon", "hectares", "landcover", "water", "burned"])))
 
 asset = f"projects/{PROJECT}/assets/galamsey_latest"
 try:
