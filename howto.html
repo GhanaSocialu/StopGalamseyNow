@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to use Stop Galamsey Now</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;1,400&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #FFFFFF; --ink: #2B2A22; --soft: #6B6650; --rule: #8F8A6E; --olive: #4A5A32; --pin: #8B3A2B;
+  --display: 'Playfair Display', 'Didot', 'Bodoni MT', Georgia, serif;
+  --text: 'Libre Baskerville', Baskerville, 'Baskerville Old Face', Georgia, serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 15px; line-height: 1.65;
+  padding: 8px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); }
+.page { max-width: 680px; margin: 0 auto; }
+header { position: relative; text-align: center; padding-bottom: 8px; border-bottom: 3px double var(--ink); }
+.back { position: absolute; top: 2px; left: 0; font-size: 11px; letter-spacing: 1.5px; color: var(--soft); text-decoration: underline; text-underline-offset: 3px; }
+.kicker { font-size: 11px; letter-spacing: 4px; color: var(--soft); margin: 0; }
+h1 { font-family: var(--display); font-size: clamp(24px, 6vw, 32px); line-height: 1.15; margin: 0; }
+.sub { font-style: italic; color: var(--soft); font-size: 14px; margin: 2px 0 0; }
+ol { margin: 22px 0 0; padding: 0; list-style: none; counter-reset: s; }
+li { counter-increment: s; padding: 14px 0 14px 40px; border-bottom: 0.5px solid var(--rule); position: relative; }
+li::before { content: counter(s); position: absolute; left: 0; top: 12px; font-family: var(--display); font-size: 22px; color: var(--pin); width: 28px; text-align: center; }
+li b { font-weight: 700; }
+.dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; background: var(--pin); border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--ink); vertical-align: -1px; }
+.note { margin-top: 22px; padding: 14px 16px; border: 1px solid var(--ink); font-size: 13.5px; }
+.note b { font-family: var(--display); font-size: 16px; display: block; margin-bottom: 4px; }
+.cta { display: inline-block; margin-top: 22px; padding: 11px 18px; font-size: 12px; letter-spacing: 1.5px; color: #EDE6D3; background: #2F3B22; text-decoration: none; }
+footer { margin-top: 28px; font-size: 11px; letter-spacing: 1.5px; color: var(--soft); text-align: center; }
+a:focus-visible { outline: 2px solid var(--olive); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <a class="back" href="./">&larr; BACK TO THE MAP</a>
+    <p class="kicker">GHANA</p>
+    <h1>How to use the map</h1>
+    <p class="sub">Stop Galamsey Now, in seven steps</p>
+  </header>
+
+  <ol>
+    <li><b>Find the red circles.</b> Each <span class="dot"></span> is a place where satellite pictures show the land changed from green to bare ground. A circle with a number groups several places close together. Tap it, or zoom in, to split it up.</li>
+    <li><b>Tap a red circle.</b> The details appear just under the map: how big it is, the nearest town or forest reserve, the date it was found, and its exact coordinates. If it falls inside a forest reserve, park or wetland, the details say so.</li>
+    <li><b>Change the view.</b> At the top right of the map, <b>Map</b> shows roads and towns, <b>Terrain</b> shows hills, forest and rivers, and <b>Satellite</b> shows the real photo of the ground.</li>
+    <li><b>Show or hide reserves.</b> The <b>Forest Reserves</b> button under the map turns the green dashed outlines on and off. Hover over an outline to see its name.</li>
+    <li><b>Look back in time.</b> After you tap a red circle, a slider called "The land in earlier years" appears. Drag it, or tap a year, to see the same place as it looked in 2018 to 2025. <b>Latest</b> brings back today's picture. The older pictures are fairly coarse, so zoom in a little.</li>
+    <li><b>Share or report a place.</b> <b>Copy</b> copies the coordinates, <b>WhatsApp</b> sends the location to a contact, and <b>Open in Maps</b> opens the spot in Google Maps. Use these when you report a place to the authorities.</li>
+    <li><b>See the biggest patches.</b> The list under the map shows the largest changes. Tap one to jump straight to it on the map.</li>
+  </ol>
+
+  <div class="note">
+    <b>Please read</b>
+    Do not visit these places. Report them to the authorities. The map shows automatic satellite detections, not verified findings, and some places may be farming or logging rather than mining. The list is updated every week, and everyone sees new results at the same time, two days after the satellite passes over.
+  </div>
+
+  <a class="cta" href="./">GO TO THE MAP</a>
+  <footer>STOP GALAMSEY NOW · DESIGNED AND POWERED BY GHANA SOCIAL UNIVERSITY</footer>
+</div>
+</body>
+</html>
