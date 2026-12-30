@@ -1,0 +1,16 @@
+name: Send email now
+on:
+  workflow_dispatch:
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/send_email.py
+        env:
+          BREVO_KEY: ${{ secrets.BREVO_KEY }}
+          BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID }}
+          BREVO_SENDER: ${{ secrets.BREVO_SENDER }}
