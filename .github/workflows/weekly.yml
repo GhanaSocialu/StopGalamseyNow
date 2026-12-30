@@ -26,3 +26,8 @@ jobs:
           git diff --cached --quiet || git commit -m "Weekly detections update"
           git pull --rebase origin main
           git push
+      - run: python scripts/send_email.py
+        env:
+          BREVO_KEY: ${{ secrets.BREVO_KEY }}
+          BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID }}
+          BREVO_SENDER: ${{ secrets.BREVO_SENDER }}
